@@ -1,4 +1,4 @@
-![Header Banner](https://capsule-render.vercel.app/api?type=rounded&color=0:1a1a2e,100:16213e&height=200&section=header&text=IvaDev&fontSize=60&fontAlignY=30&desc=Fullstack%20Developer%20|%20CRM,%20ERP,%20Dashboards&descAlignY=55&descAlign=50&animation=fadeIn&fontColor=ffffff)
+![Header Banner](https://capsule-render.vercel.app/api?type=rounded&color=0:1a1a2e,100:16213e&height=200&section=header&text=Iva.Dev&fontSize=60&fontAlignY=30&desc=Fullstack%20Developer%20|%20CRM,%20ERP,%20Dashboards&descAlignY=55&descAlign=50&animation=fadeIn&fontColor=ffffff)
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=iva&label=Profile+Views&color=0e75b6&style=flat" alt="Profile Views" />
